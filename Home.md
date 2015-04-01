@@ -2,16 +2,16 @@ Welcome to the project_group.adligo.org wiki!
 
 This is a temporary site for some quick documentation about the adligo.org software suite which is comprised of;<br/>
 
-3 Systems<br/>
-Addoc (a documentation system focused on creating revenue through adds).<br/>
-Fabricate (a concurrent build and development tool).<br/>
-Tests4j (a concurrent testing tool, for testing software at three scopes).<br/>
+## Three Systems<br/>
+# Addoc (a documentation system focused on creating revenue through adds).<br/>
+# Fabricate (a concurrent build and development tool).<br/>
+# Tests4j (a concurrent testing tool, for testing software at three scopes).<br/>
 
-Many Projects
+## Many Projects
 The adligo.org projects either complement the systems or provide a library of 
 functionality to any one who needs it.<br/>
 
-To compile the software from scratch (mostly for other developers);<br/>
+#To compile the software from scratch (mostly for other developers);<br/>
 1) download and install Git<br/>
 2) download and install Java (1.8 is preferred, although 1.7 can work)<br/>
 3) download and install Eclipse<br/>
@@ -26,15 +26,16 @@ To compile the software from scratch (mostly for other developers);<br/>
   `    PATH (must contain Git/bin, Fabricate/bin)`<br/>
   `       (Also note on Windows the PATH must contain `<br/>
   `                   Git/cmd for the ssh-agent)`<br/>
-##    To build Fabricate<br/>
-##    Install Ant;<br/>
-##    http://ant.apache.org/<br/>
-##    Get the Fabricate source;<br/>
-##    git clone git@github.com:adligo/fabricate.adligo.org.git<br/>
-##    run ant in the fabricate.adligo.org directory, and then follow <br/>
-##    the above instructions for installing Fabricate<br/>
+  `   To build Fabricate`<br/>
+  `   Install Ant;`<br/>
+  `   http://ant.apache.org/`<br/>
+  `   Get the Fabricate source;`<br/>
+  `   git clone git@github.com:adligo/fabricate.adligo.org.git`<br/>
+  `   run ant in the fabricate.adligo.org directory, and then follow `<br/>
+  `   the above instructions for installing Fabricate`<br/>
 
-##    By now you should be able to run;<br/>
-##    fab -v<br/>
-##    Version vg0_1_2.<br/>
-##    Compiled on 4/1/15 8:48:15 AM CDT.<br/>
+ ` By now you should be able to run;`<br/>
+ `  fab -v`<br/>
+ `  Which will display something like;`<br/>
+ ` Version vg0_1_2.`<br/>
+ ` Compiled on 4/1/15 8:48:15 AM CDT.`<br/>
