@@ -53,4 +53,5 @@ To compile the software from scratch (mostly for other developers);<br/>
      `git checkout v0_1`<br/>
      `fab -d`<br/>
      `fab -d cmd=classpath2eclipse`<br/>
-     `From Eclipse import the projects and set the FAB_REPO environment variable`
+     `From Eclipse import the projects from the work directory `
+     `and set the FAB_REPO environment variable.`
