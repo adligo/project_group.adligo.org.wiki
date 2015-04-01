@@ -2,12 +2,12 @@ Welcome to the project_group.adligo.org wiki!
 
 This is a temporary site for some quick documentation about the adligo.org software suite which is comprised of;<br/>
 
-## Three Systems<br/>
-# Addoc (a documentation system focused on creating revenue through adds).<br/>
-# Fabricate (a concurrent build and development tool).<br/>
-# Tests4j (a concurrent testing tool, for testing software at three scopes).<br/>
+# Three Systems<br/>
+ Addoc (a documentation system focused on creating revenue through adds).<br/>
+ Fabricate (a concurrent build and development tool).<br/>
+ Tests4j (a concurrent testing tool, for testing software at three scopes).<br/>
 
-## Many Projects
+# Many Projects
 The adligo.org projects either complement the systems or provide a library of 
 functionality to any one who needs it.<br/>
 
