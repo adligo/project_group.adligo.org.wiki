@@ -39,3 +39,10 @@ To compile the software from scratch (mostly for other developers);<br/>
  `  Which will display something like;`<br/>
  ` Version vg0_1_2.`<br/>
  ` Compiled on 4/1/15 8:48:15 AM CDT.`<br/>
+5) Obtain all the projects from github.com and build them concurrently;<br/>
+  5a) Clone the project_group project and checkout the v0_1 version;<br/>
+      `git clone git@github.com:adligo/project_group.adligo.org.git`<br/>
+      `cd project_group.adligo.org`<br/>
+      `git checkout v0_1`<br/>
+      <br/>
+      `fab'<br/>
