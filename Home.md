@@ -44,5 +44,13 @@ To compile the software from scratch (mostly for other developers);<br/>
       `git clone git@github.com:adligo/project_group.adligo.org.git`<br/>
       `cd project_group.adligo.org`<br/>
       `git checkout v0_1`<br/>
-      <br/>
-      `fab'<br/>
+      `fab`<br/>
+6) Setup a development environment (the first step is important!)<br/>
+     `mkdir work`<br/>
+     `cd work`<br/>     
+     `git clone git@github.com:adligo/project_group.adligo.org.git`<br/>
+     `cd project_group.adligo.org`<br/>
+     `git checkout v0_1`<br/>
+     `fab -d`<br/>
+     `fab -d cmd=classpath2eclipse`<br/>
+     `From Eclipse import the projects and set the FAB_REPO environment variable`
