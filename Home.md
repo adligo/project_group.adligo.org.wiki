@@ -55,3 +55,5 @@ To compile the software from scratch (mostly for other developers);<br/>
      `fab -d cmd=classpath2eclipse`<br/>
      `From Eclipse import the projects from the work directory `
      `and set the FAB_REPO environment variable.`
+     `The new Test4j dependent projects are run through main methods `
+     `in the top of the src directories (i.e. tests4j_tests...RunAllTrials)`
