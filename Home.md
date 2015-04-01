@@ -1,6 +1,6 @@
 Welcome to the project_group.adligo.org wiki!
 
-This is a temporary site for some quick documentation about the adligo.org software suite which is comprised of;# 
+This is a temporary site for some quick documentation about the adligo.org software suite which is comprised of;<br/>
 
 3 Systems
 Addoc (a documentation system focused on creating revenue through adds).
