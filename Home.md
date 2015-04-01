@@ -1,6 +1,6 @@
 Welcome to the project_group.adligo.org wiki!
 
-This is a temporary site for some quick documentation about the adligo.org software suite which is comprised of;
+This is a temporary site for some quick documentation about the adligo.org software suite which is comprised of;# 
 
 3 Systems
 Addoc (a documentation system focused on creating revenue through adds).
@@ -29,4 +29,5 @@ To compile the software from scratch (mostly for other developers);
    Install Ant;
    http://ant.apache.org/
    Get the Fabricate source;
-   git clone 
+   git clone git@github.com:adligo/fabricate.adligo.org.git
+   run ant in the fabricate.adligo.org directory
