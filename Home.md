@@ -16,8 +16,8 @@ To compile the software from scratch (mostly for other developers);<br/>
 2) download and install Java (1.8 is preferred, although 1.7 can work)<br/>
 3) download and install Eclipse<br/>
 4) Build or get and install Fabricate;<br/>
-  ` To get and install Fabricate download it from here; <br/>`
-##     http://adligo.org/repository/org/adligo/fabricate/vg0_1_2/<br/>
+  ` To get and install Fabricate download it from here; <br/>
+    http://adligo.org/repository/org/adligo/fabricate/vg0_1_2/<br/>`
 ##     Extract it and make the files in the bin directory executable (i.e. chmod +x bin/* ).<br/>
 ##     Set the following environment variables;<br/>
 ##     JAVA_HOME (where you installed java) <br/>
