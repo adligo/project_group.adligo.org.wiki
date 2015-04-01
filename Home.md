@@ -18,13 +18,14 @@ To compile the software from scratch (mostly for other developers);<br/>
 4) Build or get and install Fabricate;<br/>
   ` To get and install Fabricate download it from here; `<br/>
   ` http://adligo.org/repository/org/adligo/fabricate/vg0_1_2/`<br/>
-  ` Extract it and make the files in the bin directory executable (i.e. chmod +x bin/* ).`<br/>
-##     Set the following environment variables;<br/>
-##     JAVA_HOME (where you installed java) <br/>
-##     FABRICATE_HOME (where you installed/extracted Fabricate)<br/>
-##     PATH (must contain Git/bin, Fabricate/bin)<br/>
-##       (Also note on Windows this must contain Git/cmd)<br/>
-
+  ` Extract it and make the files in the bin directory executable.`<br/>
+  ` (i.e. chmod +x bin/* )` <br/>
+  ` Set the following environment variables; `<br/>
+  `    JAVA_HOME (where you installed java) `<br/>
+  `    FABRICATE_HOME (where you installed/extracted Fabricate)`<br/>
+  `    PATH (must contain Git/bin, Fabricate/bin)`<br/>
+  `       (Also note on Windows the PATH must contain `<br/>
+  `                   Git/cmd for the ssh-agent)`<br/>
 ##    To build Fabricate<br/>
 ##    Install Ant;<br/>
 ##    http://ant.apache.org/<br/>
