@@ -16,18 +16,24 @@ To compile the software from scratch (mostly for other developers);<br/>
 2) download and install Java (1.8 is preferred, although 1.7 can work)<br/>
 3) download and install Eclipse<br/>
 4) Build or get and install Fabricate;<br/>
-    To get and install Fabricate download it from here; <br/>
-    http://adligo.org/repository/org/adligo/fabricate/vg0_1_2/<br/>
-    Extract it and make the files in the bin directory executable (i.e. chmod +x bin/* ).<br/>
-    Set the following environment variables;<br/>
-    JAVA_HOME (where you installed java) <br/>
-    FABRICATE_HOME (where you installed/extracted Fabricate)<br/>
-    PATH (must contain Git/bin, Fabricate/bin)<br/>
-      (Also note on Windows this must contain Git/cmd)<br/>
+    ## To get and install Fabricate download it from here; <br/>
+##     http://adligo.org/repository/org/adligo/fabricate/vg0_1_2/<br/>
+##     Extract it and make the files in the bin directory executable (i.e. chmod +x bin/* ).<br/>
+##     Set the following environment variables;<br/>
+##     JAVA_HOME (where you installed java) <br/>
+##     FABRICATE_HOME (where you installed/extracted Fabricate)<br/>
+##     PATH (must contain Git/bin, Fabricate/bin)<br/>
+##       (Also note on Windows this must contain Git/cmd)<br/>
 
-   To build Fabricate<br/>
-   Install Ant;<br/>
-   http://ant.apache.org/<br/>
-   Get the Fabricate source;<br/>
-   git clone git@github.com:adligo/fabricate.adligo.org.git<br/>
-   run ant in the fabricate.adligo.org directory<br/>
+##    To build Fabricate<br/>
+##    Install Ant;<br/>
+##    http://ant.apache.org/<br/>
+##    Get the Fabricate source;<br/>
+##    git clone git@github.com:adligo/fabricate.adligo.org.git<br/>
+##    run ant in the fabricate.adligo.org directory, and then follow <br/>
+##    the above instructions for installing Fabricate<br/>
+
+##    By now you should be able to run;<br/>
+##    fab -v<br/>
+##    Version vg0_1_2.<br/>
+##    Compiled on 4/1/15 8:48:15 AM CDT.<br/>
