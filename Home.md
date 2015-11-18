@@ -3,13 +3,13 @@ Welcome to the project_group.adligo.org wiki!
 This is a temporary site for some quick documentation about the adligo.org software suite which is comprised of;<br/>
 
 **Three Current Systems, with more to come...** <br/>
-Addoc (a documentation system focused on creating revenue through adds).<br/>
-Fabricate (a concurrent build and development tool).<br/>
-Tests4j (a concurrent testing tool, for testing software at three scopes).<br/>
-...
-Intelligence4j (a central hub for input of analysis(Use-Cases, Issues), organization of work, and reporting of work accomplished, in short it will be like <a href="https://www.atlassian.com/software/jira/">JIRA</a> with massive improvements). 
-Taxi (a message/api routing protocol (piggy backed on http, https, ws, wss)/router which is deployed on Jetty in a public or private cloud; Sanctum's companion system).
-Sanctum (a middleware connection system which connects to Taxi to accept messages/api calls and facilitate connectivity to databases, filesystems, etc; Taxi's companion system). 
+<b>Addoc</b> (a documentation system focused on creating revenue through adds).<br/>
+<b>Fabricate</b> (a concurrent build and development tool).<br/>
+<b>Tests4j</b> (a concurrent testing tool, for testing software at three scopes).<br/>
+...<br/>
+<b>Intelligence4j</b> (a central hub for input of analysis(Use-Cases, Issues), organization of work, and reporting of work accomplished, in short it will be like <a href="https://www.atlassian.com/software/jira/">JIRA</a> with massive improvements). <br/>
+<b>Taxi</b> (a message/api routing protocol (piggy backed on http, https, ws, wss)/router which is deployed on Jetty in a public or private cloud; Sanctum's companion system).<br/>
+<b>Sanctum</b> (a middleware connection system which connects to Taxi to accept messages/api calls and facilitate connectivity to databases, filesystems, etc; Taxi's companion system). <br/>
 
 **Many Projects**
 The adligo.org projects either complement the systems or provide a library of 
