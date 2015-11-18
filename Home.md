@@ -2,10 +2,14 @@ Welcome to the project_group.adligo.org wiki!
 
 This is a temporary site for some quick documentation about the adligo.org software suite which is comprised of;<br/>
 
-**Three Systems** <br/>
+**Three Current Systems, with more to come...** <br/>
 Addoc (a documentation system focused on creating revenue through adds).<br/>
 Fabricate (a concurrent build and development tool).<br/>
 Tests4j (a concurrent testing tool, for testing software at three scopes).<br/>
+...
+Intelligence4j (a central hub for input of analysis(Use-Cases, Issues), organization of work, and reporting of work accomplished, in short it will be like <a href="https://www.atlassian.com/software/jira/">JIRA</a> with massive improvements). 
+Taxi (a message/api routing protocol (piggy backed on http, https, ws, wss)/router which is deployed on Jetty in a public or private cloud; Sanctum's companion system).
+Sanctum (a middleware connection system which connects to Taxi to accept messages/api calls and facilitate connectivity to databases, filesystems, etc; Taxi's companion system). 
 
 **Many Projects**
 The adligo.org projects either complement the systems or provide a library of 
@@ -59,3 +63,6 @@ To compile the software from scratch (mostly for other developers);<br/>
      `and set the FAB_REPO environment variable.`
      `The new Test4j dependent projects are currently run only through main methods `
      `in the top of the src directories (i.e. tests4j_tests...RunAllTrials)`
+
+Donations may be made using instructions here;
+http://www.plumfund.com/crowdfunding/adligoorg
