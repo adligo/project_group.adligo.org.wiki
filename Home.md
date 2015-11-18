@@ -64,5 +64,5 @@ To compile the software from scratch (mostly for other developers);<br/>
      `The new Test4j dependent projects are currently run only through main methods `
      `in the top of the src directories (i.e. tests4j_tests...RunAllTrials)`
 
-Donations may be made using instructions here;
+Donations may be made using instructions here;<br/>
 http://www.plumfund.com/crowdfunding/adligoorg
