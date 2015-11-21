@@ -64,5 +64,8 @@ To compile the software from scratch (mostly for other developers);<br/>
      `The new Test4j dependent projects are currently run only through main methods `
      `in the top of the src directories (i.e. tests4j_tests...RunAllTrials)`
 
+Questions and comments on the adligo.org java suite can be discussed using the 
+<a href="https://groups.google.com/forum/#!forum/adligoorg" > adligo.org Google Group;</a><br/>
+
 Donations may be made using instructions here;<br/>
 http://www.plumfund.com/crowdfunding/adligoorg
