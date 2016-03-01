@@ -17,8 +17,8 @@ functionality to any one who needs it.<br/>
 
 To compile the software from scratch (mostly for other developers);<br/>
 1) download and install Git<br/>
-    Note the initial release requires the git client 1.9.3, due to a bug
-    in checking the version of Git in Fabricate.<br/>
+    <b>Note the initial release requires the git client 1.9.3, due to a bug
+    in checking the version of Git in Fabricate.</b><br/>
 2) download and install Java (1.8 is preferred, although 1.7 can work)<br/>
 3) download and install Eclipse<br/>
 4) Build or get and install Fabricate;<br/>
